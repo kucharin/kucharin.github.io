@@ -1,0 +1,18 @@
+*{box-sizing:border-box}
+html{color:#322e27;background:#f5edda;font-family:Nunito,system-ui,sans-serif;font-size:100%}
+body{margin:0;line-height:1.66}
+header,footer{width:min(72rem,90%);margin:auto;padding:1.2rem 0;display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+header{border-bottom:1px solid #bfae8a}
+nav,.actions{display:flex;flex-wrap:wrap;gap:1.25rem}
+a{color:#75392d;text-underline-offset:.18em;text-decoration-thickness:1px}
+a:focus-visible{outline:3px solid #714f23;outline-offset:4px}
+.signature,h1,h2{font-family:Caveat,Georgia,serif;color:#322e27}
+.signature{font-size:1.8rem;text-decoration:none;font-weight:700}
+main{width:min(43rem,90%);margin:clamp(2.5rem,7vw,6rem) auto}
+h1{font-size:clamp(2.55rem,6vw,4.2rem);line-height:1.04;margin:.45rem 0 1rem}
+h2{font-size:clamp(1.85rem,4vw,2.45rem);line-height:1.13;margin:2.2rem 0 .65rem}
+p,li{font-size:1.1rem}p{margin:.85rem 0}.intro{font-size:1.25rem;color:#554b3a}
+.byline,.section-name,footer{font-size:1rem;color:#625647}.byline{margin:1.5rem 0 2.2rem}.section-name{margin:0}
+blockquote{margin:1.5rem 0;padding:.65rem 1.15rem;border-left:4px solid #b58248;background:#fae8ad;line-height:1.7}
+.reading{padding-left:1.3rem}.reading li{margin:1rem 0}.reading p{margin:.15rem 0}.reading a{font-weight:700}
+aside,footer{border-top:1px solid #bfae8a}aside{margin-top:2.5rem}footer{justify-content:flex-start}
